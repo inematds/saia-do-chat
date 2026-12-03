@@ -82,6 +82,7 @@ Who does it: 🧠 session with Nei · ⚙️ script/timer · 🤖 `claude -p`
 ## Based on
 
 - [OSWork](https://eventos.inema.pro/oswork/#comece): the 17 steps from the terminal to the agent, GitHub and VPS (full course: [OSWork v6.2](https://inematds.github.io/oswork-v62/)).
+- [From chat to agent](https://inematds.github.io/do-chat-ao-agente-v72/) (in Portuguese): the 4-step program — [terminal](https://inematds.github.io/do-chat-ao-agente-terminal-v72/), [assistant with memory](https://inematds.github.io/do-chat-ao-agente-jarvis-v72/), [queues](https://inematds.github.io/do-chat-ao-agente-filas-v72/) and [social media on autopilot](https://inematds.github.io/do-chat-ao-agente-redes-v72/).
 - The AL1–AL5 ladder from the [nivel-ia](https://inematds.github.io/nivel-ia/guia/) and [Escada 2028](https://inematds.github.io/futuro2028/guia/) kits.
 
 Open and free content from [INEMA.CLUB](https://inema.club).

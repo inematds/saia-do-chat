@@ -193,6 +193,7 @@ e grava o alarme, o `rotina.bat` chama o agente com prova e grava o alarme.
 ## Próximos degraus (outros kits grátis do INEMA)
 
 - OSWork completo (8 módulos, 49 aulas): https://inematds.github.io/oswork-v62/
+- Formação Do chat ao agente (terminal, assistente com memória, filas, redes): https://inematds.github.io/do-chat-ao-agente-v72/
 - Exercícios do chat ao criador de agentes: https://github.com/inematds/jornada-agentes
 - Medir o seu nível real nos registros do Claude/Codex: https://inematds.github.io/nivel-ia/guia/
 - Esperar trabalho longo sem ficar na tela: https://inematds.github.io/espera-sem-voce/guia/
