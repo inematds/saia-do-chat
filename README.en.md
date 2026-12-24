@@ -39,6 +39,23 @@ If you can't open the links, tell me and I'll paste the content here.
 | **Playbook** (from zero to a scheduled agent) | [PLAYBOOK.md](PLAYBOOK.md) (in Portuguese) — commands, what appears on the screen and "done when" for each rung |
 | **Kit** (ready to use) | [modelos/](modelos) — agent rules, Windows and Mac/Linux/VPS routine + [test](scripts/checar.sh) |
 
+## What’s in the kit
+
+This kit helps you take a task you repeat from the chat to an AI agent in a folder of yours, until it runs on its own on schedule and leaves an alarm if it fails. Here’s what you get:
+
+**The main pieces**
+
+- **[AL1 to AL5 ladder (in Portuguese)](ESCADA.md)**: shows the five steps and brings three questions to find out which one each of your tasks is on.
+- **[Ready-made prompt to paste (in Portuguese)](PEDIDO.md)**: asks the AI in your chat to ask about your tasks, point out which one climbs first and guide you one step at a time.
+- **[Agent rules (in Portuguese)](modelos/AGENTS.md)**: tells the agent what the task is, what proof it must deliver and what it can't do; you fill in the blanks.
+- **[Routine for Windows](modelos/rotina.bat)**: calls the agent at the time you schedule and writes an alarm file if it exits with an error.
+- **[Routine for Mac, Linux or server](modelos/rotina.sh)**: does the same on those systems and cuts off anything that runs past 30 minutes; on Mac, the cutoff needs an extra program.
+
+**What comes with it**
+
+- **[Step-by-step playbook (in Portuguese)](PLAYBOOK.md)**: guides you from the terminal (the command window) to the scheduled routine and tells you when each step is ready.
+- **[Kit test](scripts/checar.sh)**: checks that the templates are complete and tests, with a fake agent, the alarm of the Mac and Linux routine.
+
 ---
 
 ## Technical setup

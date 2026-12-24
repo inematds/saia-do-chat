@@ -42,6 +42,23 @@ Se não conseguir abrir os links, me diga e eu colo o conteúdo aqui.
 | **Playbook** (do zero ao agente agendado) | [PLAYBOOK.md](PLAYBOOK.md) — comandos, o que aparece na tela e "pronto quando" de cada degrau |
 | **Kit** (pronto para usar) | [modelos/](modelos) — regras do agente, rotina do Windows e do Mac/Linux/VPS + [teste](scripts/checar.sh) |
 
+## O que vem no kit
+
+Este kit serve para levar uma tarefa que você repete do chat a um agente de IA na sua pasta, até ela rodar sozinha no horário e deixar um alarme se falhar. Para isso, você recebe:
+
+**As peças principais**
+
+- **[Escada AL1 a AL5](ESCADA.md)**: mostra os cinco degraus e traz três perguntas para achar em qual deles está cada tarefa sua.
+- **[Pedido pronto para colar](PEDIDO.md)**: pede à IA do seu chat que pergunte suas tarefas, aponte qual sobe primeiro e guie você um passo por vez.
+- **[Regras do agente](modelos/AGENTS.md)**: diz ao agente qual é a tarefa, que prova ele deve entregar e o que não pode fazer; você completa os espaços.
+- **[Rotina para Windows](modelos/rotina.bat)**: chama o agente no horário que você agendar e grava um arquivo de alarme se ele sair com erro.
+- **[Rotina para Mac, Linux ou servidor](modelos/rotina.sh)**: faz o mesmo nesses sistemas e corta o que passa de 30 minutos; no Mac, o corte pede um programa extra.
+
+**O que vem junto**
+
+- **[Playbook passo a passo](PLAYBOOK.md)**: guia você do terminal (a tela de comandos) à rotina agendada e diz quando cada degrau está pronto.
+- **[Teste do kit](scripts/checar.sh)**: confere se os modelos estão completos e testa, com um agente falso, o alarme da rotina de Mac e Linux.
+
 ---
 
 ## Instalação técnica

@@ -39,6 +39,23 @@ Si no puedes abrir los enlaces, dímelo y pego el contenido aquí.
 | **Playbook** (de cero al agente programado) | [PLAYBOOK.md](PLAYBOOK.md) (en portugués) — comandos, qué aparece en pantalla y "listo cuando" de cada peldaño |
 | **Kit** (listo para usar) | [modelos/](modelos) — reglas del agente, rutina de Windows y de Mac/Linux/VPS + [prueba](scripts/checar.sh) |
 
+## Qué incluye el kit
+
+Este kit te ayuda a llevar una tarea que repites del chat a un agente de IA en tu carpeta, hasta que corra sola en el horario y deje una alarma si falla. Para eso, recibes lo siguiente:
+
+**Las piezas principales**
+
+- **[Escalera AL1 a AL5 (en portugués)](ESCADA.md)**: muestra los cinco escalones y trae tres preguntas para encontrar en cuál de ellos está cada tarea tuya.
+- **[Pedido listo para pegar (en portugués)](PEDIDO.md)**: le pide a la IA de tu chat que te pregunte por tus tareas, señale cuál sube primero y te guíe un paso a la vez.
+- **[Reglas del agente (en portugués)](modelos/AGENTS.md)**: le dice al agente cuál es la tarea, qué prueba debe entregar y qué no puede hacer; tú completas los espacios.
+- **[Rutina para Windows](modelos/rotina.bat)**: llama al agente en el horario que programes y guarda un archivo de alarma si termina con error.
+- **[Rutina para Mac, Linux o servidor](modelos/rotina.sh)**: hace lo mismo en esos sistemas y corta lo que pasa de 30 minutos; en Mac, el corte requiere un programa extra.
+
+**Lo que viene incluido**
+
+- **[Playbook paso a paso (en portugués)](PLAYBOOK.md)**: te guía de la terminal (la ventana de comandos) a la rutina programada y te dice cuándo está listo cada escalón.
+- **[Prueba del kit](scripts/checar.sh)**: revisa si los modelos están completos y prueba, con un agente falso, la alarma de la rutina de Mac y Linux.
+
 ---
 
 ## Instalación técnica
