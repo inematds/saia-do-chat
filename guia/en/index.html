@@ -642,6 +642,28 @@
   </div>
 </div></section>
 
+<section id="custos"><style>#custos .cu-g{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;margin-top:24px}#custos .cu-c{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;min-width:0}#custos .cu-c h3{margin:0 0 8px;font-size:1.05rem}#custos .cu-c p{margin:0;color:var(--mut)}#custos .cu-t{margin-top:24px;border:1px solid var(--line);border-radius:14px;overflow:hidden}#custos table{width:100%;min-width:0;border-collapse:collapse;margin:0}#custos th,#custos td{text-align:left;vertical-align:top;padding:12px 14px;border:0;border-bottom:1px solid var(--line);overflow-wrap:anywhere}#custos tr:last-child td{border-bottom:0}#custos td:nth-child(n+3){color:var(--mut)}#custos .cu-n{margin-top:16px;color:var(--mut)}@media(max-width:640px){#custos tr:first-child{display:none}#custos tr{display:block;padding:12px 14px;border-bottom:1px solid var(--line)}#custos tr:last-child{border-bottom:0}#custos td{display:block;padding:2px 0;border:0}#custos td:first-child{font-weight:700}#custos td:nth-child(n+3)::before{content:attr(data-l) ': ';font-weight:600}}#custos code{display:inline-block;max-width:100%;overflow-wrap:anywhere}</style><div class="wrap">
+<p class="kicker">How much it costs</p>
+<h2>What’s free and what uses AI</h2>
+<p class="sub">The guide and the kit are free. You need a paid Claude or ChatGPT subscription; check the price on the official website. The kit doesn't use pay-per-use billing: the agent uses up your plan's limit. A server (VPS) is optional and paid separately.</p>
+<div class="cu-g">
+<div class="cu-c"><h3>🧠 AI</h3><p>Guides you in the chat, does the tasks in your folder and writes the report with the proof. Each run, including the scheduled one, uses up your plan's limit.</p></div>
+<div class="cu-c"><h3>⚙️ Software, no AI</h3><p>Git, copying the templates, scheduling on your computer and the warning in <code>ALARME.txt</code>. None of this uses AI.</p></div>
+</div>
+<div class="cu-t"><table>
+<tr><th>Step</th><th>Who does it</th><th>What it uses</th><th>Where to change the model</th></tr>
+<tr><td data-l="Step">Paste the ready-made prompt into the chat and get guided one step at a time</td><td data-l="Who does it">🧠 AI in your chat</td><td data-l="What it uses">your plan's limit</td><td data-l="Where to change the model">the model of the open session</td></tr>
+<tr><td data-l="Step">Install Git, Node and the agent, and download the kit</td><td data-l="Who does it">🙋 you</td><td data-l="What it uses">free</td><td data-l="Where to change the model">doesn't use a model</td></tr>
+<tr><td data-l="Step">Open the agent in the folder and ask for the list of your tasks</td><td data-l="Who does it">🧠 Claude Code or Codex</td><td data-l="What it uses">your plan's limit</td><td data-l="Where to change the model">the model of the open session</td></tr>
+<tr><td data-l="Step">Fill in the rules and the routine's task</td><td data-l="Who does it">🙋 you</td><td data-l="What it uses">nothing, if you fill it in by hand</td><td data-l="Where to change the model">doesn't use a model</td></tr>
+<tr><td data-l="Step">Run the task three times with no conversation and check the report</td><td data-l="Who does it">🧠 Claude Code or Codex</td><td data-l="What it uses">your plan's limit</td><td data-l="Where to change the model">the command doesn't pick a model: the agent's default applies</td></tr>
+<tr><td data-l="Step">Schedule the routine on Windows, Mac or Linux</td><td data-l="Who does it">⚙️ computer's scheduler</td><td data-l="What it uses">nothing</td><td data-l="Where to change the model">doesn't use a model</td></tr>
+<tr><td data-l="Step">The routine calls the agent on its own on schedule</td><td data-l="Who does it">🧠 Claude Code or Codex</td><td data-l="What it uses">your plan's limit</td><td data-l="Where to change the model"><code>AGENTE</code> swaps the agent; the model is its default</td></tr>
+<tr><td data-l="Step">Write the alarm if the routine fails</td><td data-l="Who does it">⚙️ routine script</td><td data-l="What it uses">nothing</td><td data-l="Where to change the model">doesn't use a model</td></tr>
+</table></div>
+<p class="cu-n"><code>AGENTE</code> is in <code>modelos/rotina.bat</code> (Windows) and <code>modelos/rotina.sh</code> (Mac and Linux); a long task or a very frequent routine uses more of your plan's limit.</p>
+</div></section>
+
 <section id="precisa"><div class="wrap">
   <p class="kicker">Before you start</p>
   <h2>What you need to have, and what the kit doesn't promise</h2>

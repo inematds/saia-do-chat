@@ -39,6 +39,13 @@ If you can't open the links, tell me and I'll paste the content here.
 | **Playbook** (from zero to a scheduled agent) | [PLAYBOOK.md](PLAYBOOK.md) (in Portuguese) — commands, what appears on the screen and "done when" for each rung |
 | **Kit** (ready to use) | [modelos/](modelos) — agent rules, Windows and Mac/Linux/VPS routine + [test](scripts/checar.sh) |
 
+## How much it costs
+
+The guide and the kit are free. You need a paid Claude or ChatGPT subscription; check the price on the official website. The kit doesn't use pay-per-use billing: the agent uses up your plan's limit. A server (VPS) is optional and paid separately.
+
+- **🧠 AI:** Guides you in the chat, does the tasks in your folder and writes the report with the proof. Each run, including the scheduled one, uses up your plan's limit.
+- **⚙️ Software, no AI:** Git, copying the templates, scheduling on your computer and the warning in `ALARME.txt`. None of this uses AI.
+
 ## What’s in the kit
 
 This kit helps you take a task you repeat from the chat to an AI agent in a folder of yours, until it runs on its own on schedule and leaves an alarm if it fails. Here’s what you get:

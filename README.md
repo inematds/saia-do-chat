@@ -42,6 +42,13 @@ Se não conseguir abrir os links, me diga e eu colo o conteúdo aqui.
 | **Playbook** (do zero ao agente agendado) | [PLAYBOOK.md](PLAYBOOK.md) — comandos, o que aparece na tela e "pronto quando" de cada degrau |
 | **Kit** (pronto para usar) | [modelos/](modelos) — regras do agente, rotina do Windows e do Mac/Linux/VPS + [teste](scripts/checar.sh) |
 
+## Quanto custa
+
+O guia e o kit são gratuitos. Você precisa ter a assinatura paga do Claude ou do ChatGPT; confira o preço no site oficial. O kit não usa cobrança por uso: o agente gasta o limite do seu plano. Servidor (VPS) é opcional e pago à parte.
+
+- **🧠 IA:** Guia você no chat, faz as tarefas na sua pasta e escreve o relatório com a prova. Cada rodada, inclusive a agendada, gasta o limite do seu plano.
+- **⚙️ Programa, sem IA:** Git, cópia dos modelos, agendamento no computador e o aviso em `ALARME.txt`. Nada disso gasta IA.
+
 ## O que vem no kit
 
 Este kit serve para levar uma tarefa que você repete do chat a um agente de IA na sua pasta, até ela rodar sozinha no horário e deixar um alarme se falhar. Para isso, você recebe:
